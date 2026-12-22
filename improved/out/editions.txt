@@ -1,0 +1,40 @@
+IBS, June 2025
+  shares of the most exposed, least exposed and all jobs: 2 of 9 within 4 percent
+  variance shares: 10 of 49 within 4 percent
+  question weights, PIAAC (package file Tables10_15.txt): 31 of 434 rows of two or more numbers are printed in the same order
+  question weights, STEP (package file Tables_S16_S21.txt): 0 of 270 rows of two or more numbers are printed in the same order
+  prediction models (package file Table_S9.txt): 3 of 31 rows of two or more numbers are printed in the same order
+  correlates of exposure (package file TableS6.txt): 0 of 135 rows of two or more numbers are printed in the same order
+IBS, October 2025
+  shares of the most exposed, least exposed and all jobs: 2 of 9 within 4 percent
+  variance shares: 4 of 49 within 4 percent
+  question weights, PIAAC (package file Tables10_15.txt): 434 of 434 rows of two or more numbers are printed in the same order
+  question weights, STEP (package file Tables_S16_S21.txt): 179 of 270 rows of two or more numbers are printed in the same order
+  prediction models (package file Table_S9.txt): 6 of 31 rows of two or more numbers are printed in the same order
+  correlates of exposure (package file TableS6.txt): 8 of 135 rows of two or more numbers are printed in the same order
+IZA DP 18235, October 2025
+  shares of the most exposed, least exposed and all jobs: 2 of 9 within 4 percent
+  variance shares: 4 of 49 within 4 percent
+  question weights, PIAAC (package file Tables10_15.txt): 434 of 434 rows of two or more numbers are printed in the same order
+  question weights, STEP (package file Tables_S16_S21.txt): 179 of 270 rows of two or more numbers are printed in the same order
+  prediction models (package file Table_S9.txt): 6 of 31 rows of two or more numbers are printed in the same order
+  correlates of exposure (package file TableS6.txt): 8 of 135 rows of two or more numbers are printed in the same order
+ADB WP 836, January 2026
+  shares of the most exposed, least exposed and all jobs: 2 of 9 within 4 percent
+  variance shares: 4 of 49 within 4 percent
+  (this file has no appendix: question weights and prediction models are not printed in it)
+  question weights, PIAAC (package file Tables10_15.txt): 1 of 434 rows of two or more numbers are printed in the same order
+  question weights, STEP (package file Tables_S16_S21.txt): 0 of 270 rows of two or more numbers are printed in the same order
+  prediction models (package file Table_S9.txt): 0 of 31 rows of two or more numbers are printed in the same order
+  correlates of exposure (package file TableS6.txt): 8 of 135 rows of two or more numbers are printed in the same order
+IBS, October 2026 (scored)
+  shares of the most exposed, least exposed and all jobs: 4 of 9 within 4 percent
+  variance shares: 5 of 42 within 4 percent
+  question weights, PIAAC (package file Tables10_15.txt): 128 of 434 rows of two or more numbers are printed in the same order
+  question weights, STEP (package file Tables_S16_S21.txt): 0 of 270 rows of two or more numbers are printed in the same order
+  prediction models (package file Table_S9.txt): 5 of 31 rows of two or more numbers are printed in the same order
+  correlates of exposure (package file TableS6.txt): 0 of 135 rows of two or more numbers are printed in the same order
+Exposures drawn in Figure 7 of the October 2025 edition (IZA, PDF pages 24 and 25) against the package's exposure file
+  survey1: 392 points drawn, 392 values in the package, 296 paired by GDP per capita: equal within 0.01: 40, median difference 0.051, correlation 0.968
+  survey2: 144 points drawn, 144 values in the package, 120 paired by GDP per capita: equal within 0.01: 23, median difference 0.058, correlation 0.998
+  predicted: 710 points drawn, 710 values in the package, 479 paired by GDP per capita: equal within 0.01: 38, median difference 0.108, correlation 0.964

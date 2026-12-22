@@ -1,0 +1,19 @@
+table,row,column,value,place
+Table 5,most exposed,low,26.3,PDF page 16
+Table 5,most exposed,middle,23.7,PDF page 16
+Table 5,most exposed,high,50.0,PDF page 16
+Table 5,least exposed,low,65.6,PDF page 16
+Table 5,least exposed,middle,28.4,PDF page 16
+Table 5,least exposed,high,6.0,PDF page 16
+Table 5,total employment,low,41.5,PDF page 16
+Table 5,total employment,middle,34.0,PDF page 16
+Table 5,total employment,high,24.5,PDF page 16
+Table 7,GDP per capita (log),Occupational structure,21.7,PDF page 19
+Table 7,GDP per capita (log),ICT intensity,40.8,PDF page 19
+Table 7,GDP per capita (log),Human capital,15.6,PDF page 19
+Table 7,GDP per capita (log),Firm characteristics,1.5,PDF page 19
+Table 7,GDP per capita (log),Development indicators,1.7,PDF page 19
+Table 7,GDP per capita (log),Time trend,6.3,PDF page 19
+Table 7,GDP per capita (log),Explained variance,87.5,PDF page 19
+Text,Figure 1,correlation with Felten et al.,0.90,PDF page 9
+Text,Figure B2,correlation with Eloundou et al.,0.91,PDF page 9

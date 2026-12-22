@@ -1,0 +1,52 @@
+A. Against the authors' posted result files (the package's own version)
+Table S9 (prediction models): coefficients 62 of 62, standard errors 62 of 62, stars 62 of 62, observations and R-squared 16 of 16; largest difference in a coefficient 0.0005 (ict_import_t, column 1)
+Exposure file, 1d occupations: values equal within 0.00001: 1684 of 1684 (predicted countries 1132 of 1132); missing in the same cells: True; largest difference 5e-07
+Exposure file, 2d occupations: values equal within 0.00001: 7783 of 7783 (predicted countries 5230 of 5230); missing in the same cells: True; largest difference 5e-07
+Exposure file, column source_isco1d: 211 of 211
+Exposure file, column source_isco2d: 211 of 211
+Table 1 (who holds the most and least exposed jobs): 9 of 9 at the printed digit
+                    low  middle   high
+Unnamed: 0                            
+most exposed      27.91   22.07  50.02
+least exposed     58.65   31.41   9.94
+total employment  41.46   33.96  24.58
+Table S6 (correlates of exposure): coefficients 96 of 290, standard errors 242 of 290, stars 290 of 290, observations and R-squared 8 of 8; largest difference in a coefficient 0.0116 (gvcefsh_demean_gdp_pc, column 1)
+   differs: ti_computer_use_sc 1 ours -0.2103 (0.2722) 0 stars theirs -0.208 (0.271) 0 stars
+   differs: ti_computer_use_sc 2 ours -0.1808 (0.2448) 0 stars theirs -0.178 (0.244) 0 stars
+   differs: ti_computer_use_sc 3 ours -0.1720 (0.2463) 0 stars theirs -0.17 (0.245) 0 stars
+   differs: ti_computer_use_sc 4 ours -0.1413 (0.2462) 0 stars theirs -0.139 (0.245) 0 stars
+   differs: ti_computer_use_sc2 1 ours 0.9196 (0.1988) 3 stars theirs 0.919 (0.198) 3 stars
+   differs: ti_computer_use_sc2 2 ours 0.7501 (0.1830) 3 stars theirs 0.749 (0.182) 3 stars
+   differs: ti_computer_use_sc2 3 ours 0.7176 (0.1825) 3 stars theirs 0.718 (0.182) 3 stars
+   differs: ti_computer_use_sc2 4 ours 0.6555 (0.1833) 3 stars theirs 0.655 (0.183) 3 stars
+   and 190 more
+Table S7 (variance shares): 56 of 56 equal at two decimals, largest difference 1.9e-06 points
+Tables S10 to S15 (question weights, PIAAC): coefficients 781 of 781, standard errors 781 of 781, stars 781 of 781, observations and R-squared 70 of 70; largest difference in a coefficient 0.0005 (5.g_q02d, column 31)
+Tables S16 to S21 (question weights, STEP): coefficients 770 of 770, standard errors 770 of 770, stars 770 of 770, observations and R-squared 70 of 70; largest difference in a coefficient 0.0005 (0.ti_computer_use, column 5)
+Correlation over 39 United States occupations: with Felten et al. 0.9029 (do-file title: 91%), with Eloundou et al. 0.9222 (do-file title: 92%)
+Link the package has no script for: survey exposures of country and occupation as weighted means of the worker file: 544 of 552 (not in the worker file: 8, [('CN', 1)])
+
+B. Against the version of the paper that was scored (IBS Working Paper 02/2025, October 2026)
+Table 5, most exposed, low: paper 26.3, ours 27.91, difference +6.1 percent, NOT within 4 percent
+Table 5, most exposed, middle: paper 23.7, ours 22.07, difference -6.9 percent, NOT within 4 percent
+Table 5, most exposed, high: paper 50.0, ours 50.02, difference +0.0 percent, within 4 percent
+Table 5, least exposed, low: paper 65.6, ours 58.65, difference -10.6 percent, NOT within 4 percent
+Table 5, least exposed, middle: paper 28.4, ours 31.41, difference +10.6 percent, NOT within 4 percent
+Table 5, least exposed, high: paper 6.0, ours 9.94, difference +65.7 percent, NOT within 4 percent
+Table 5, total employment, low: paper 41.5, ours 41.46, difference -0.1 percent, within 4 percent
+Table 5, total employment, middle: paper 34.0, ours 33.96, difference -0.1 percent, within 4 percent
+Table 5, total employment, high: paper 24.5, ours 24.58, difference +0.3 percent, within 4 percent
+Table 7, GDP per capita (log), Occupational structure: paper 21.7, ours 20.96, difference -3.4 percent, within 4 percent
+Table 7, GDP per capita (log), ICT intensity: paper 40.8, ours 35.44, difference -13.1 percent, NOT within 4 percent
+Table 7, GDP per capita (log), Human capital: paper 15.6, ours 13.10, difference -16.0 percent, NOT within 4 percent
+Table 7, GDP per capita (log), Firm characteristics: paper 1.5, ours 3.98, difference +165.4 percent, NOT within 4 percent
+Table 7, GDP per capita (log), Development indicators: paper 1.7, ours -4.23, difference -348.7 percent, NOT within 4 percent
+Table 7, GDP per capita (log), Time trend: paper 6.3, ours 11.88, difference +88.5 percent, NOT within 4 percent
+Table 7, GDP per capita (log), Explained variance: paper 87.5, ours 81.13, difference -7.3 percent, NOT within 4 percent
+Text, Figure 1, correlation with Felten et al.: paper 0.9, ours 0.90, difference +0.3 percent, within 4 percent
+Text, Figure B2, correlation with Eloundou et al.: paper 0.91, ours 0.92, difference +1.3 percent, within 4 percent
+within 4 percent: 7 of 18; of Table 5: 4 of 9
+Figure 2, survey1: 392 points drawn, 392 values in the package, 312 paired by GDP per capita: equal within 0.01: 35, median difference 0.044, largest 0.515, correlation 0.997
+Figure 2, survey2: 234 points drawn, 144 values in the package, 128 paired by GDP per capita: equal within 0.01: 10, median difference 0.091, largest 0.221, correlation 0.998
+Figure 2, US: 16 points drawn, 16 values in the package, 16 paired by GDP per capita: equal within 0.01: 1, median difference 0.057, largest 0.152, correlation 0.993
+Figure 2, predicted: 620 points drawn, 710 values in the package, 495 paired by GDP per capita: equal within 0.01: 25, median difference 0.109, largest 0.645, correlation 0.974

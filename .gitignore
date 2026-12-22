@@ -1,0 +1,12 @@
+__pycache__/
+*.pdf
+*.zip
+# the authors' package, which this repository does not hold
+improved/inputs/data/
+improved/inputs/authors_output/
+# our output, but it repeats values of the authors' package row by row (run_all.sh writes it again; checksums in improved/test/withheld.sha256)
+improved/out/exposures.csv
+improved/out/us_occupations.csv
+improved/out/table_s9.csv
+improved/out/table_s7.csv
+improved/out/question_weights.csv

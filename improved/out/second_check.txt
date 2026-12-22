@@ -1,0 +1,2 @@
+Table S9, technicians: largest relative gap, coefficients 4.0e-13, errors 9.9e-14
+Table S6, column 1, 201571 workers: largest relative gap, coefficients 2.7e-12, clustered errors 2.9e-09
