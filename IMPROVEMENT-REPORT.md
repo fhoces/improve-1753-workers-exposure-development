@@ -5,8 +5,8 @@
 | Study | Workers' exposure to AI across development stages |
 | Authors | Piotr Lewandowski, Karol Madoń and Albert Park, 2025 |
 | Version used | IBS Working Paper 02/2025, version of October 2026, https://ibs.org.pl/wp-content/uploads/2025/03/Workers_AI_exposure_across_development_stages_IBS_WP_202502.pdf |
-| Census score before | 4 of 7: licensed software, needs Stata. The first score was 3 of 7, given before the package on an author's page was found. The project lead ruled on 22 December 2026 that files on an author's own site count |
-| Census score after | 5 of 7. The project lead ruled on 22 December 2026 that the score is 5, because the chain runs and no public edition of the paper prints the numbers of the authors' package. Mark: "our translation" |
+| Census score before | 3 of 6: licensed software, needs Stata. The first score was 2 of 6, given before the package on an author's page was found. The project lead ruled on 22 December 2026 that files on an author's own site count |
+| Census score after | 4 of 6. The project lead ruled on 22 December 2026 that the score is 4, because the chain runs and no public edition of the paper prints the numbers of the authors' package. Mark: "our translation" |
 | Date | 21 December 2026, second check 22 December 2026 |
 | Done by | Claude Opus 5.6 (plan, code, checks, report; second check by a separate run of the same model), under the census project's improvement protocol |
 | Cost | 6.65 dollars at API list prices: 3.64 for the code and its checks and 3.01 for the second check |
@@ -100,13 +100,13 @@ and its main output with neither.
 
 **What each reading gives, and the ruling.**
 - The version scored (IBS, October 2026) taken as the published result: the run gives 4 of 9 numbers of Table 5. This
-  reading gives 5 of 7.
+  reading gives 4 of 6.
 - The version the author's page names beside the package (IZA, October 2025) taken as the published result: the run gives
-  2 of 9 numbers of its Table 7. This reading gives 5 of 7.
+  2 of 9 numbers of its Table 7. This reading gives 4 of 6.
 - The authors' posted result files taken as the published result: all 9,467 exposures and the 9 shares are equal. No public
-  paper that was read prints these numbers. This reading gives 6 of 7.
+  paper that was read prints these numbers. This reading gives 5 of 6.
 
-The project lead ruled on 22 December 2026 that the score is 5 of 7. The reason: the chain runs, and no public edition of
+The project lead ruled on 22 December 2026 that the score is 4 of 6. The reason: the chain runs, and no public edition of
 the paper prints the numbers of the authors' package, so the posted result files cannot stand as the published result.
 
 **Other checks.**
